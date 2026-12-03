@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Slack 美化
 // @namespace    https://github.com/honwebx/slack-beautify
-// @version      1.0.3
+// @version      1.0.4
 // @description  气泡消息、界面精简、客服频道专属样式、编辑器固定
 // @match        https://app.slack.com/*
 // @run-at       document-start
@@ -147,6 +147,10 @@
     [data-sb-mine] .c-message_kit__blocks a,
     [data-sb-mine] .c-message_kit__blocks .p-rich_text_slug {
       color: var(--dt_color-theme-content-hgl-1, #e3ffff) !important;
+    }
+    [data-sb-mine] .c-message_kit__blocks .c-message__message_blocks th,
+    [data-sb-mine] .c-message_kit__blocks .c-message__message_blocks td {
+        color: rgba(var(--sk_primary_foreground,29, 28, 29), 1) !important;
     }
     /* 附件/文件整体右移 */
     [data-sb-mine] .c-files_container,
